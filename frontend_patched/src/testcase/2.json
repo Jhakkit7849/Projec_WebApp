@@ -1,0 +1,5 @@
+[
+      { "input": "3 4", "output": "7" },
+      { "input": "100 200", "output": "300" },
+      { "input": "0 0", "output": "0" }
+    ]
